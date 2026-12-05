@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Face Analysis System</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+    <h1> AI Face Analysis System</h1>
+    <p>Emotion • Age • Gender • Ethnicity Detection</p>
+
+    <video id="video" autoplay></video>
+
+    <button onclick="capture()">Analyze Face</button>
+
+    <canvas id="canvas" style="display: none;"></canvas>
+
+    <h2 id="result"></h2>
+    </div>
+
+    <script src="/static/js/scripts.js"></script>
+    
+</body>
+</html>

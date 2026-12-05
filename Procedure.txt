@@ -1,0 +1,1 @@
+1.Install libraries: pip install fastapi uvicorn opencv-python deepface python-multipart pillow
